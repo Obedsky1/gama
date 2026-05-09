@@ -1,0 +1,5 @@
+{
+  "name": "TikTok Games",
+  "description": "A TikTok-style vertical scrolling app featuring classic mini-games like Tetris, Blockblast, and more.",
+  "requestFramePermissions": []
+}
